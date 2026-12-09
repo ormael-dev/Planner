@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+*.apk
+*.aab
+
+# Keystores & secrets (NEVER commit to a public repo)
+*.keystore
+*.jks
+keystore.properties
+android/keystore.properties
+.env
+.env.*
+
+# Android / Gradle
+.gradle-tmp/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/release/
+
+# Tests & reports
+test-results/
+playwright-report/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
